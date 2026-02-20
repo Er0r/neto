@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:neto}",
+            "name": "Debug neto",
+            "target": "neto",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug neto"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:neto}",
+            "name": "Release neto",
+            "target": "neto",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release neto"
+        }
+    ]
+}
